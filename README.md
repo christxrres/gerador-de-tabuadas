@@ -10,7 +10,7 @@ Projeto criado para praticar manipulação de DOM, eventos de formulário e gera
 
 ## 🚀 Demonstração
 
-🔗 GitHub Pages: *[Link](Link)*
+🔗 Acesse no Vercel: *[Link](https://gerador-de-tabuadas.vercel.app/)*
 
 ## 🛠️ Tecnologias utilizadas
 
